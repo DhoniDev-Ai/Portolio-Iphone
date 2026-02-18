@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- ===============================
+     BASIC SEO OPTIMIZATION
+=================================-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TRIANGLE - Premium Business & Creative Agency delivering high-end professional solutions.">
+<meta name="keywords" content="Premium Agency, Business, Consulting, Portfolio, Professional Services">
+<meta name="author" content="TRIANGLE">
+
+<title>TRIANGLE | Premium Agency Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ===============================
+   GLOBAL RESET
+=================================*/
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins', sans-serif;
+background:#0d0d0d;
+color:#ffffff;
+overflow-x:hidden;
+}
+
+h1,h2,h3{
+font-family:'Playfair Display', serif;
+letter-spacing:1px;
+}
+
+section{
+padding:100px 8%;
+}
+
+.gold{
+color:#d4af37;
+}
+
+/* ===============================
+   PRELOADER
+=================================*/
+#preloader{
+position:fixed;
+width:100%;
+height:100%;
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+.loader{
+border:4px solid #222;
+border-top:4px solid #d4af37;
+border-radius:50%;
+width:50px;
+height:50px;
+animation:spin 1s linear infinite;
+}
+@keyframes spin{
+100%{transform:rotate(360deg);}
+}
+
+/* ===============================
+   NAVBAR
+=================================*/
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.8);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:45px;
+height:45px;
+border-radius:50%;
+border:2px solid #d4af37;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#fff;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+.menu-toggle{
+display:none;
+font-size:25px;
+cursor:pointer;
+}
+
+/* ===============================
+   HERO SECTION
+=================================*/
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1600');
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:3.5rem;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin-bottom:30px;
+color:#ccc;
+}
+
+.btn{
+padding:14px 35px;
+border-radius:50px;
+background:#d4af37;
+color:#000;
+font-weight:600;
+text-decoration:none;
+transition:0.4s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 25px rgba(212,175,55,0.5);
+}
+
+/* ===============================
+   SERVICES
+=================================*/
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:#111;
+padding:35px;
+border-radius:15px;
+transition:0.4s;
+border:1px solid #222;
+}
+
+.card i{
+font-size:35px;
+color:#d4af37;
+margin-bottom:20px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#d4af37;
+}
+
+/* ===============================
+   PORTFOLIO
+=================================*/
+.portfolio-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.portfolio-item{
+position:relative;
+overflow:hidden;
+border-radius:15px;
+}
+
+.portfolio-item img{
+width:100%;
+display:block;
+transition:0.5s;
+}
+
+.portfolio-overlay{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+display:flex;
+justify-content:center;
+align-items:center;
+opacity:0;
+transition:0.4s;
+}
+
+.portfolio-overlay h3{
+color:#d4af37;
+}
+
+.portfolio-item:hover img{
+transform:scale(1.1);
+}
+
+.portfolio-item:hover .portfolio-overlay{
+opacity:1;
+}
+
+/* ===============================
+   CONTACT
+=================================*/
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+background:#111;
+border:1px solid #333;
+color:#fff;
+border-radius:8px;
+}
+
+input:focus,textarea:focus{
+outline:none;
+border-color:#d4af37;
+}
+
+iframe{
+border-radius:15px;
+}
+
+/* ===============================
+   FOOTER
+=================================*/
+footer{
+background:#000;
+padding:40px 8%;
+text-align:center;
+border-top:1px solid #222;
+}
+
+.social-icons a{
+margin:0 12px;
+color:#d4af37;
+font-size:20px;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+transform:scale(1.2);
+}
+
+/* ===============================
+   SCROLL ANIMATION
+=================================*/
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:0.8s;
+}
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* ===============================
+   RESPONSIVE
+=================================*/
+@media(max-width:900px){
+.contact-grid{
+grid-template-columns:1fr;
+}
+nav{
+display:none;
+flex-direction:column;
+position:absolute;
+top:70px;
+right:8%;
+background:#000;
+padding:20px;
+}
+nav.active{
+display:flex;
+}
+.menu-toggle{
+display:block;
+}
+.hero h1{
+font-size:2.5rem;
+}
+}
+
+</style>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader"><div class="loader"></div></div>
+
+<!-- NAVBAR -->
+<header>
+<div class="logo">
+<img src="https://static.vecteezy.com/system/resources/previews/009/605/829/non_2x/fak-circle-letter-logo-design-with-circle-and-ellipse-shape-fak-ellipse-letters-with-typographic-style-the-three-initials-form-a-circle-logo-fak-circle-emblem-abstract-monogram-letter-mark-vector.jpg" alt="Logo">
+<h3 class="gold">TRIANGLE</h3>
+</div>
+<div class="menu-toggle"><i class="fas fa-bars"></i></div>
+<nav>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<h1 class="gold">We Build Premium Brands</h1>
+<p>Luxury strategy, elite execution, and professional digital experiences designed for high-value businesses.</p>
+<a href="tel:98814807**" class="btn">Start Your Project</a>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="reveal">
+<h2 class="gold">Our Expertise</h2><br>
+<div class="services-grid">
+<div class="card"><i class="fa-solid fa-gem"></i><h3>Brand Identity</h3><p>Luxury branding & visual identity design.</p></div>
+<div class="card"><i class="fa-solid fa-code"></i><h3>Web Development</h3><p>High-performance premium websites.</p></div>
+<div class="card"><i class="fa-solid fa-chart-line"></i><h3>Growth Strategy</h3><p>Scaling brands with elite strategy.</p></div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="reveal">
+<h2 class="gold">Selected Work</h2><br>
+<div class="portfolio-grid">
+<div class="portfolio-item">
+<img alt="office" src="https://source.unsplash.com/500x500/?luxury,office" >
+<div class="portfolio-overlay"><h3>Luxury Office</h3></div>
+</div>
+<div class="portfolio-item">
+<img alt="Corprate" src="https://source.unsplash.com/500x500/?corporate,branding">
+<div class="portfolio-overlay"><h3>Corporate Branding</h3></div>
+</div>
+<div class="portfolio-item">
+<img alt="Premium Website" src="https://source.unsplash.com/500x500/?modern,website">
+<div class="portfolio-overlay"><h3>Premium Website</h3></div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+<h2 class="gold">Contact Us</h2><br>
+<div class="contact-grid">
+<div>
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button type="submit" class="btn">Send Message</button>
+</form>
+</div>
+<div>
+<p><strong>Phone:</strong> 98814807**</p>
+<p><strong>Email:</strong> ytninna9@gmail.com</p>
+<iframe title="MAP" src="https://maps.google.com/maps?q=india&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%" height="250"></iframe>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="social-icons">
+<a aria-label="instagram" href="#"><i class="fab fa-instagram"></i></a>
+<a aria-label="Facebook" href="#"><i class="fab fa-facebook"></i></a>
+<a aria-label="Whatsapp" href="https://wa.me/98814807**"><i class="fab fa-whatsapp"></i></a>
+<a aria-label="Maail" href="mailto:ytninna9@gmail.com"><i class="fa fa-envelope"></i></a>
+<a aria-label="Youtube" href="https://youtube.com/@movietime27-7?si=yJPBAuna2xkLXguS"><i class="fab fa-youtube"></i></a>
+</div>
+<br>
+<p>© 2026 TRIANGLE. All Rights Reserved.</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+/* PRELOADER */
+window.addEventListener("load",()=>{
+document.getElementById("preloader").style.display="none";
+});
+
+/* MOBILE MENU */
+document.querySelector(".menu-toggle").onclick=()=>{
+document.querySelector("nav").classList.toggle("active");
+};
+
+/* SCROLL REVEAL */
+window.addEventListener("scroll",()=>{
+document.querySelectorAll(".reveal").forEach(el=>{
+let windowHeight=window.innerHeight;
+let elementTop=el.getBoundingClientRect().top;
+if(elementTop<windowHeight-100){
+el.classList.add("active");
+}
+});
+});
+
+</script>
+
+</body>
+</html>
